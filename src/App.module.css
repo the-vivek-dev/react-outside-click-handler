@@ -1,0 +1,9 @@
+body{
+    background-color: cyan;
+}
+
+.main{
+    position: absolute;
+    left: 20rem;
+    top: 3rem;
+}
